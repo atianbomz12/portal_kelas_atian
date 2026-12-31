@@ -1,0 +1,20 @@
+:root{--utama:#0F766E;--teks:#172026;--latar:#F6F7F5;--kartu:#fff;--bahaya:#B42318;--r:12px}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--latar);color:var(--teks)}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;background:var(--kartu);border-bottom:1px solid #e4e7e4}
+header a{color:var(--utama);text-decoration:none;font-weight:600}
+main{max-width:640px;margin:auto;padding:16px}
+.card{background:var(--kartu);border-radius:var(--r);padding:16px;margin-bottom:12px;box-shadow:0 1px 3px #0001;overflow-wrap:anywhere}
+label{display:block;margin:8px 0 4px;font-size:14px;font-weight:600}
+input,select,textarea{width:100%;padding:10px;border:1px solid #cbd2ce;border-radius:8px;font:inherit}
+button{margin-top:12px;padding:10px 16px;border:0;border-radius:8px;background:var(--utama);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button:disabled{opacity:.6}
+button.alt{background:#e4e7e4;color:var(--teks)}
+button.danger{background:var(--bahaya)}
+.steps{display:flex;gap:4px;margin-bottom:12px;font-size:13px}
+.steps span{flex:1;text-align:center;border-bottom:4px solid #d5dad6;padding-bottom:4px}
+.steps span.on{border-color:var(--utama);font-weight:700}
+.price{font-size:20px;font-weight:700;color:var(--utama)}
+.badge{display:inline-block;padding:2px 8px;border-radius:99px;background:#e4e7e4;font-size:13px}
+.error{background:#fee4e2;color:var(--bahaya);padding:12px;border-radius:8px;margin-bottom:12px}
+.code{font:700 18px monospace;user-select:all}
