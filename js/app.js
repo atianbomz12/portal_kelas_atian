@@ -99,7 +99,15 @@ function cek() {
 function route() {
   $('#error').hidden = true;
   if (location.hash === '#/cek') return cek();
-  run(null, async () => { produkList = await api('listProduk'); katalog(); });
+  view('Memuat...');
+  run(null, async () => {
+    try { produkList = await api('listProduk'); katalog(); }
+    catch (e) {
+      view('<button id="ulang">Coba lagi</button>');
+      $('#ulang').onclick = route;
+      throw e;
+    }
+  });
 }
 onhashchange = route;
 // Klik link ke halaman yang sedang aktif tidak memicu hashchange
